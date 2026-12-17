@@ -20,24 +20,6 @@ A Telegram bot for tracking currency exchange rates.
 - SQLite
 - aiosqlite
 
-## Installation
-
-Clone repository:
-
-git clone YOUR_REPOSITORY_URL
-
-Install dependencies:
-
-pip install -r requirements.txt
-
-Create .env file:
-
-BOT_TOKEN=YOUR_TELEGRAM_BOT_TOKEN
-
-Run:
-
-python main.py
-
 ## Commands
 
 /start - Start bot
